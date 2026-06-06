@@ -1,0 +1,251 @@
+DSA syllabus
+=============
+If you're learning DSA for coding interviews, competitive programming, or software engineering roles, this roadmap works well:
+
+Phase 1: Programming Fundamentals (1–2 weeks)
+Choose one language:
+
+ (most common for DSA)
+
+
+
+Learn:
+
+Variables, loops, functions
+
+Arrays/lists
+
+Strings
+
+Recursion basics
+
+Time & Space Complexity (Big O)
+
+Phase 2: Basic Data Structures (2–3 weeks)
+Arrays
+Traversal
+
+Searching
+
+Prefix Sum
+
+Sliding Window
+
+Two Pointers
+
+Strings
+Pattern matching
+
+String manipulation
+
+Hashing basics
+
+Linked Lists
+Singly
+
+Doubly
+
+Circular
+
+Reversal
+
+Cycle detection
+
+Stack & Queue
+Monotonic Stack
+
+Circular Queue
+
+Deque
+
+Practice: 50–70 problems.
+
+Phase 3: Hashing & Recursion (1–2 weeks)
+Hashing
+HashMap
+
+HashSet
+
+Frequency counting
+
+Recursion
+Recursive thinking
+
+Backtracking introduction
+
+Problems:
+
+Permutations
+
+Combinations
+
+Subsets
+
+Phase 4: Trees (3 weeks)
+Binary Trees
+DFS
+
+BFS
+
+Tree Traversals
+
+Binary Search Trees
+Insert
+
+Delete
+
+Search
+
+Advanced Trees
+Heap
+
+Priority Queue
+
+Trie
+
+Practice:
+
+Lowest Common Ancestor
+
+Diameter
+
+Balanced Tree
+
+Phase 5: Searching & Sorting (1 week)
+Sorting:
+
+Bubble
+
+Selection
+
+Insertion
+
+Merge Sort
+
+Quick Sort
+
+Heap Sort
+
+Searching:
+
+Binary Search
+
+Variants of Binary Search
+
+Phase 6: Backtracking (1 week)
+Topics:
+
+N Queens
+
+Sudoku Solver
+
+Rat in a Maze
+
+Generate Parentheses
+
+Phase 7: Greedy Algorithms (1 week)
+Topics:
+
+Activity Selection
+
+Fractional Knapsack
+
+Job Scheduling
+
+Huffman Coding
+
+Phase 8: Graphs (3–4 weeks)
+Basics
+Graph Representation
+
+BFS
+
+DFS
+
+Advanced
+Topological Sort
+
+Union Find (DSU)
+
+Dijkstra
+
+Bellman-Ford
+
+Floyd-Warshall
+
+Minimum Spanning Tree
+
+Kruskal
+
+Prim
+
+Practice heavily here.
+
+Phase 9: Dynamic Programming (4 weeks)
+Start with:
+
+Fibonacci
+
+Climbing Stairs
+
+House Robber
+
+Then:
+
+0/1 Knapsack
+
+LCS
+
+LIS
+
+Matrix DP
+
+Bitmask DP
+
+This is the most important interview topic.
+
+Phase 10: Advanced Topics (Optional)
+Segment Trees
+
+Fenwick Trees (BIT)
+
+Sparse Table
+
+KMP
+
+Rabin-Karp
+
+Z Algorithm
+
+Suffix Array
+
+Advanced Graph Algorithms
+
+Interview Preparation (Last 1–2 months)
+Blind 75
+Study problems from:
+
+LeetCode
+
+Then move to:
+
+NeetCode 150
+
+Top Interview Questions
+
+Target:
+
+250–350 quality problems solved
+
+Medium-level problems comfortably
+
+Common patterns recognized instantly
+
+Suggested Timeline
+Beginner → Job-ready: 4–6 months (1–2 hrs/day)
+
+Fast-track: 2–3 months (4–6 hrs/day)
+
+Priority order: Arrays → Strings → Linked List → Stack/Queue → Hashing → Trees → Heap → Binary Search → Recursion → Backtracking → Graphs → Dynamic Programming → Advanced Topics.
+
+
